@@ -1,0 +1,359 @@
+[
+  {
+    "frame": "frame_00000_00000.00s.jpg",
+    "timestamp_sec": 0.0,
+    "ocr_text": "@Solaras70",
+    "scene_score": 1.0,
+    "reason": "first_sample"
+  },
+  {
+    "frame": "frame_00001_00001.97s.jpg",
+    "timestamp_sec": 1.97,
+    "ocr_text": "ZOTAR BY ERY ASS oi 听 译 、 时 间 轴 、 @sscnse of near As 起 ra 3BluelBrc 3",
+    "scene_score": 0.1891,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00002_00005.91s.jpg",
+    "timestamp_sec": 5.91,
+    "ocr_text": "“Nhe introduction of mumibers as coordinates fis am act of violence.”",
+    "scene_score": 0.1317,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00003_00013.78s.jpg",
+    "timestamp_sec": 13.78,
+    "ocr_text": "itty 加 awe ae | Ht =r SESH ! a tad I | I eeae tg TD eseanasases LL IL LL) tL I) eeee | | uilding block for linear algebra is the,v LU sees jsaugsesasesg sepa neseneaee Se een Rena ne aa oe se ue Be ue oe ee ae CT] oe Be ae B 本 r 国 国 [ 口 国 口 国 Bt 国 口 C =] a s a =] a a a a a =] a a a",
+    "scene_score": 0.1801,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00004_00015.75s.jpg",
+    "timestamp_sec": 15.75,
+    "ocr_text": "mh Il -| 十 上 HH 二 REFEFRN 十 HEHE | 一 Lek Lt af aS Ss SS SUSE SESE “TEL ey ja",
+    "scene_score": 0.1429,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00005_00023.62s.jpg",
+    "timestamp_sec": 23.62,
+    "ocr_text": "See AL o ZO NEUES YOU seeX broadly speakingXthere are three distinct but related ideas about vectors",
+    "scene_score": 0.1816,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00006_00027.56s.jpg",
+    "timestamp_sec": 27.56,
+    "ocr_text": "© tt oar ty. i TL Sy 2 AE my student 二 计算 机 专业 学 生 的 视角 CS",
+    "scene_score": 0.1177,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00007_00029.53s.jpg",
+    "timestamp_sec": 29.53,
+    "ocr_text": "(] v TEE 计算 机 专业 学 生 Pinysies stmutsmt em = CS student and the mathematician's perspective",
+    "scene_score": 0.1175,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00008_00031.50s.jpg",
+    "timestamp_sec": 31.5,
+    "ocr_text": "mt WK Pinysics stuclyrtrand Mt }raaet tere AS einen The physics student perspective is that vectors are arrows pointing In space}",
+    "scene_score": 0.1313,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00009_00033.47s.jpg",
+    "timestamp_sec": 33.47,
+    "ocr_text": "物理 专业 学 生 的 视角 ne S SU ESSAI ase",
+    "scene_score": 0.1217,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00010_00053.15s.jpg",
+    "timestamp_sec": 53.15,
+    "ocr_text": "计 筑 机 专业 学 生 的 视角 LANCN SSIES, GEESE Studlemt",
+    "scene_score": 0.1264,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00011_00059.06s.jpg",
+    "timestamp_sec": 59.06,
+    "ocr_text": "Vectors & lists of mambo GR © Gee",
+    "scene_score": 0.1493,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00012_00086.62s.jpg",
+    "timestamp_sec": 86.62,
+    "ocr_text": "数学 家 的 视角 The mathematician¥on the other,hand¥seeks to generalize both of these views’",
+    "scene_score": 0.2165,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00013_00088.59s.jpg",
+    "timestamp_sec": 88.59,
+    "ocr_text": "数学 家 的 视角 TN 一 aw |< ae: Fel es ait A RUA The mathematician¥Yon the other hand¥seeks to generalize both of these views’",
+    "scene_score": 0.1121,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00014_00124.02s.jpg",
+    "timestamp_sec": 124.02,
+    "ocr_text": "DLE AE ee fy at Think of some vector...",
+    "scene_score": 0.1448,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00015_00131.90s.jpg",
+    "timestamp_sec": 131.9,
+    "ocr_text": "",
+    "scene_score": 0.1874,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00016_00133.87s.jpg",
+    "timestamp_sec": 133.87,
+    "ocr_text": "更 具体 地 说 和 考虑 这 个 箭头 落 在 某 个 坐标 系 中 风 比 如 xy 平面 And specifically<think about that arrow. inside a coordinate System 和 iike the x-y plane’",
+    "scene_score": 0.1161,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00017_00135.84s.jpg",
+    "timestamp_sec": 135.84,
+    "ocr_text": "a a a a,",
+    "scene_score": 0.1823,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00018_00167.33s.jpg",
+    "timestamp_sec": 167.33,
+    "ocr_text": "",
+    "scene_score": 0.2408,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00019_00169.30s.jpg",
+    "timestamp_sec": 169.3,
+    "ocr_text": "",
+    "scene_score": 0.2263,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00020_00173.24s.jpg",
+    "timestamp_sec": 173.24,
+    "ocr_text": "pt te CCCP REC COCOA Cee EPEEEEE CCCs err CCC eee Cee Creer ee ee eee ee [SS a |",
+    "scene_score": 0.1777,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00021_00175.21s.jpg",
+    "timestamp_sec": 175.21,
+    "ocr_text": "",
+    "scene_score": 0.2266,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00022_00177.18s.jpg",
+    "timestamp_sec": 177.18,
+    "ocr_text": "Bi SRK SAIS PS RIO SxS",
+    "scene_score": 0.1252,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00023_00198.83s.jpg",
+    "timestamp_sec": 198.83,
+    "ocr_text": "i es Ce ies Ciel i Ree Re Cteet Rees Cee Rees Geet teens Cement Me -二 | 上 一",
+    "scene_score": 0.1802,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00024_00200.80s.jpg",
+    "timestamp_sec": 200.8,
+    "ocr_text": "Tf leg fot 十 十 二 SHEE | HARARE ee 十 和 二 二 AEE I ef Tee 十 二 二 SE EEE HE Bon -十 二 ET EE TREE — tt Ld Be be pecepesces Be Se Ge 6 Ge babe HT Se eH Be Ge Ge 6 Ge 5858 —o fe fT tafe BS 65808 Gee 005 bf fh ef te tS SL LILI | | | ]",
+    "scene_score": 0.1526,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00025_00202.77s.jpg",
+    "timestamp_sec": 202.77,
+    "ocr_text": "",
+    "scene_score": 0.1858,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00026_00210.64s.jpg",
+    "timestamp_sec": 210.64,
+    "ocr_text": "",
+    "scene_score": 0.1028,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00027_00248.05s.jpg",
+    "timestamp_sec": 248.05,
+    "ocr_text": "APHIS RNAS xAly ASS = teh AO za Wellyouradc eine cnc called ne eax stwhichnc perpenciculanio Goin nercvand yraxesy",
+    "scene_score": 0.1029,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00028_00289.39s.jpg",
+    "timestamp_sec": 289.39,
+    "ocr_text": "“EOE -ERELELE",
+    "scene_score": 0.1617,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00029_00346.48s.jpg",
+    "timestamp_sec": 346.48,
+    "ocr_text": "",
+    "scene_score": 0.1896,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00030_00364.20s.jpg",
+    "timestamp_sec": 364.2,
+    "ocr_text": "ee ee Reed tees Ree he Cena Res Gene ees Cee! Sees Seen Re TTT TTT THEEEEEE 十 十 F 二",
+    "scene_score": 0.2037,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00031_00366.17s.jpg",
+    "timestamp_sec": 366.17,
+    "ocr_text": "",
+    "scene_score": 0.247,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00032_00368.13s.jpg",
+    "timestamp_sec": 368.13,
+    "ocr_text": "",
+    "scene_score": 0.1709,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00033_00391.76s.jpg",
+    "timestamp_sec": 391.76,
+    "ocr_text": "",
+    "scene_score": 0.1013,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00034_00423.26s.jpg",
+    "timestamp_sec": 423.26,
+    "ocr_text": "Ee es Cee ee Ce es ee ie Cet Res Seed Rees Cent tenes Cenc Ree EH TEN ED DT Coe RGR R0R Cee 一",
+    "scene_score": 0.1858,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00035_00448.85s.jpg",
+    "timestamp_sec": 448.85,
+    "ocr_text": "",
+    "scene_score": 0.1887,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00036_00500.03s.jpg",
+    "timestamp_sec": 500.03,
+    "ocr_text": "Xf",
+    "scene_score": 0.1056,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00037_00502.00s.jpg",
+    "timestamp_sec": 502.0,
+    "ocr_text": "\\ 为 什么 数学 家 只 考虑 这 两 种 运算 由 并 且 又 是 如 何 \\",
+    "scene_score": 0.2828,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00038_00503.97s.jpg",
+    "timestamp_sec": 503.97,
+    "ocr_text": "{ VS how and why the mathematician thinks only about these operations’",
+    "scene_score": 0.2656,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00039_00513.81s.jpg",
+    "timestamp_sec": 513.81,
+    "ocr_text": "; Vowel ee Rye! 加 hySlc 实际 上 上 天 论 你 怎么 看 待 向 量 都 无 所 谓 针 或 把 向 量 看 作 空间 中 的 笠 头 tuCLellt ‘In truthvit doesn't matter, whether, you think aboutvectors as fundamentally being arrows in.space\\",
+    "scene_score": 0.1184,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00040_00531.53s.jpg",
+    "timestamp_sec": 531.53,
+    "ocr_text": "jam) [ass] [aan) [tse] [a =1.@1 =1.58 =1.&f 一 2.3j =2.21 eso | | esa | | ear] | -iT Es e 2.) I yy aw oe Se 线性 代数 为 数据 分 析 提 供 了 到 条 将 大 量 数据 列表 概念 化 瘟 可 视 化 的 渠道",
+    "scene_score": 0.1201,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00041_00535.47s.jpg",
+    "timestamp_sec": 535.47,
+    "ocr_text": "网 las) Law) Loe) [7 [ces [aes | ee ial an 2a ae ee 28 —",
+    "scene_score": 0.1563,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00042_00537.44s.jpg",
+    "timestamp_sec": 537.44,
+    "ocr_text": "ee tee Cee! bes Rene! Ge Bee! tes Cine Rees Ree Res Rene! tes Rent! Ree 人 ne Ge Ge Ge bebe bebe -人 一 二 — | tin meena BENG T Tots tS NW JL in 258) — LESS 224 |e TAINS 一 NSS a ToT Rg SINE! oe es ee SNe TOTS ree Te] See 1 T* 1 ee pe be epee See ee 1，*| ToT. T. te f=} | fo| See eee See ne pe pe pee jy SS SP Pp",
+    "scene_score": 0.2357,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00043_00539.41s.jpg",
+    "timestamp_sec": 539.41,
+    "ocr_text": "yj Si Peneeest ates OAM beets dels a . ae r 和 ala",
+    "scene_score": 0.239,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00044_00541.37s.jpg",
+    "timestamp_sec": 541.37,
+    "ocr_text": "",
+    "scene_score": 0.2047,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00045_00543.34s.jpg",
+    "timestamp_sec": 543.34,
+    "ocr_text": "线性 代数 S p ‘igen | wate Gases 理学 家 和 计算 机 图 形 程序 员 提 供 闻 语言 |， FT 站 RD | Gages | 1 四 1 1 1 Nit gives people like physicists and computer, graphics programmers.alanguage",
+    "scene_score": 0.1251,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00046_00551.22s.jpg",
+    "timestamp_sec": 551.22,
+    "ocr_text": "",
+    "scene_score": 0.1793,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00047_00553.19s.jpg",
+    "timestamp_sec": 553.19,
+    "ocr_text": "planel=s NumberPlaneQ) pivcreatreye PiCreature(color, fon’ PINK)) plane.prepare_fil 举 个 例子 两 当 我 制作 这 些 动画 时 丙 我 首先 考虑 空间 中 究竟 发 生 了 什么",
+    "scene_score": 0.1462,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00048_00555.15s.jpg",
+    "timestamp_sec": 555.15,
+    "ocr_text": "1 画面 面 画面 画面 和 IDOODDD IDDDODDODD IDOODODODCO IOC DOGO IOORSDCDODCD IOC IDOI IODODDDO (OOOO IDDDDD POOL 动画 时 抽 我 首先 考虑 空间 中 究竟 发 生 了 什么 此 举 个 例子 品 当 我 制作 这 en | do mathy,animations§forexa",
+    "scene_score": 0.1303,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00049_00566.97s.jpg",
+    "timestamp_sec": 566.97,
+    "ocr_text": "Nest vido: Lincar combinations, spam, ancl bases",
+    "scene_score": 0.1582,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00050_00568.94s.jpg",
+    "timestamp_sec": 568.94,
+    "ocr_text": "Nest vido: Lincar comibinations, spam, ancl bases So there are your,vector, basics}",
+    "scene_score": 0.1307,
+    "reason": "scene_change"
+  }
+]

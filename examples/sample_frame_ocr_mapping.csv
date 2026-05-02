@@ -1,0 +1,5 @@
+frame,timestamp_sec,ocr_text,scene_score,reason
+frame_00000_00000.00s.jpg,0.0,课程名称 计算机视觉导论,1.0,first_sample
+frame_00001_00004.00s.jpg,4.0,Chapter 1 Image Formation,0.6231,scene_change
+frame_00002_00008.00s.jpg,8.0,实验步骤 1.打开摄像头 2.读取视频流,0.4816,scene_change
+frame_00003_00012.00s.jpg,12.0,结论 OCR 在高对比文本上表现稳定,0.5579,scene_change

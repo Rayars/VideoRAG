@@ -1,0 +1,30 @@
+[
+  {
+    "frame": "frame_00000_00000.00s.jpg",
+    "timestamp_sec": 0.0,
+    "ocr_text": "课程名称 计算机视觉导论",
+    "scene_score": 1.0,
+    "reason": "first_sample"
+  },
+  {
+    "frame": "frame_00001_00004.00s.jpg",
+    "timestamp_sec": 4.0,
+    "ocr_text": "Chapter 1 Image Formation",
+    "scene_score": 0.6231,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00002_00008.00s.jpg",
+    "timestamp_sec": 8.0,
+    "ocr_text": "实验步骤 1.打开摄像头 2.读取视频流",
+    "scene_score": 0.4816,
+    "reason": "scene_change"
+  },
+  {
+    "frame": "frame_00003_00012.00s.jpg",
+    "timestamp_sec": 12.0,
+    "ocr_text": "结论 OCR 在高对比文本上表现稳定",
+    "scene_score": 0.5579,
+    "reason": "scene_change"
+  }
+]
